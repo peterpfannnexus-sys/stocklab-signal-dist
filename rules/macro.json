@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-11",
  "source": "FRED",
  "stress_h5": false,
  "stress_std": true,
@@ -11,7 +11,7 @@
   "unrate_date": "2026-11-01",
   "indpro_yoy": 0.0166,
   "indpro_date": "2026-10-01",
-  "cpi_yoy": 0.0391,
-  "cpi_date": "2026-10-01"
+  "cpi_yoy": 0.0368,
+  "cpi_date": "2026-11-01"
  }
 }
